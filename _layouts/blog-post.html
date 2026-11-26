@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title }} — Prabhav Singh</title>
+  <meta name="description" content="{{ page.excerpt | strip_html | strip_newlines | truncate: 200 | escape }}">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lato:wght@300;400;700;900&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- KaTeX: $$...$$ display, $...$ inline -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.querySelector('.bp-content'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+
+  <link rel="stylesheet" href="/assets/css/blog.css">
+  <link rel="stylesheet" href="/assets/blog/soi-anim.css">
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T5N5JY1E21"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-T5N5JY1E21');
+  </script>
+</head>
+<body class="bp">
+
+<header class="bp-top">
+  <a class="bp-home" href="/">Prabhav Singh</a>
+  <nav aria-label="Site navigation">
+    <a href="/">Home</a>
+    <a href="/publications">Publications</a>
+    <a href="/blog/" class="on">Blog</a>
+    <a href="/random">Misc</a>
+  </nav>
+</header>
+
+<header class="bp-head">
+  <h1>{{ page.title }}</h1>
+  {% if page.subtitle != '' %}<p class="bp-sub">{{ page.subtitle }}</p>{% endif %}
+  <div class="bp-authors">
+    {% for a in page.authors %}<span class="bp-au">{% if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% if a.equal %}<sup class="bp-eq" title="Equal advising">&#9880;</sup>{% endif %}</span>{% unless forloop.last %}<span class="bp-comma">,</span> {% endunless %}{% endfor %}
+  </div>
+  <div class="bp-meta">
+    <span>{{ page.date | date: "%b %-d, %Y" }}</span>
+    {% if page.venue != '' %}<span>{{ page.venue }}</span>{% endif %}
+  </div>
+  {% assign has_eq = false %}{% for a in page.authors %}{% if a.equal %}{% assign has_eq = true %}{% endif %}{% endfor %}
+  {% if has_eq %}<div class="bp-eqnote"><sup>&#9880;</sup> Equal advising</div>{% endif %}
+  <div class="bp-links">
+    {% if page.paper_url != '' %}<a href="{{ page.paper_url }}"><i class="fas fa-file-lines"></i> Paper</a>{% else %}<span class="off" title="Link coming soon"><i class="fas fa-file-lines"></i> Paper</span>{% endif %}
+    {% if page.code_url != '' %}<a href="{{ page.code_url }}"><i class="fab fa-github"></i> Code</a>{% endif %}
+    {% if page.video_url and page.video_url != '' %}<a href="{{ page.video_url }}"><i class="fas fa-circle-play"></i> Video</a>{% else %}<span class="off" title="Link coming soon"><i class="fas fa-circle-play"></i> Video</span>{% endif %}
+  </div>
+</header>
+
+<div class="bp-wrap">
+  <aside class="bp-toc" aria-label="Contents">
+    <details class="bp-toc-box" open>
+      <summary>Contents</summary>
+      <ol id="bp-toc-list"></ol>
+    </details>
+  </aside>
+
+  <article class="bp-article">
+    <div class="bp-content">
+      {{ content }}
+    </div>
+    <footer class="bp-foot"><a href="/blog/">&larr; All posts</a></footer>
+  </article>
+</div>
+
+<script src="/assets/blog/soi-anim.js"></script>
+<script>
+(function () {
+  var content = document.querySelector('.bp-content');
+  var list = document.getElementById('bp-toc-list');
+  var heads = content.querySelectorAll('h2, h3');
+  var links = [];
+  if (!heads.length) { document.querySelector('.bp-toc').style.display = 'none'; return; }
+  heads.forEach(function (h) {
+    if (!h.id) h.id = h.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    var li = document.createElement('li'); li.className = h.tagName === 'H3' ? 'sub' : '';
+    var a = document.createElement('a'); a.href = '#' + h.id; a.textContent = h.textContent;
+    li.appendChild(a); list.appendChild(li); links.push({ h: h, a: a });
+  });
+  // scroll-spy: the active entry is the last heading above 28% of the viewport
+  function spy() {
+    var cut = window.innerHeight * 0.28, cur = links[0];
+    links.forEach(function (l) { if (l.h.getBoundingClientRect().top <= cut) cur = l; });
+    links.forEach(function (l) { l.a.classList.toggle('on', l === cur); });
+  }
+  window.addEventListener('scroll', spy, { passive: true }); spy();
+  // on narrow screens the contents box starts collapsed
+  if (window.matchMedia('(max-width: 1179px)').matches) document.querySelector('.bp-toc-box').open = false;
+})();
+</script>
+</body>
+</html>

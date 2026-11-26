@@ -5,29 +5,27 @@ permalink: /
 
 # hello!
 
-I'm **Prabhav Singh** *(pronounced **Pruh-bhav**)*.
+I'm **Prabhav Singh** *(pronounced **Pruh-bhav**, IPA: /prəbʱəʋ/)*.
 
-I am a first-year Ph.D. student at **UT Austin**, advised by Prof. [Elias Stengel-Eskin](https://esteng.github.io) and Prof. [Jessy Li](https://jessyli.com). 
+I am a first-year Ph.D. student at **The University of Texas at Austin**, advised by **Prof. [Elias Stengel-Eskin](https://esteng.github.io)** and **Prof. [Jessy Li](https://jessyli.com)**. 
 
 Before joining UT, I received my MS in Computer Science with a specialization in [Human Language Technologies](https://www.clsp.jhu.edu/human-language-technology-masters/) from [Johns Hopkins University](https://engineering.jhu.edu) and the [Center for Language and Speech Processing (CLSP)](https://www.clsp.jhu.edu/). I was fortunate to be advised by [Prof. Jason Eisner](https://www.cs.jhu.edu/~jason/) and [Prof. Jesus Villalba](https://engineering.jhu.edu/faculty/jesus-villalba/). 
 
-Before that, I earned my **Bachelor’s in Electrical Engineering** from [Delhi University](https://www.du.ac.in), where I worked with [Prof. K.P.S. Rana](https://sites.google.com/site/kpsrana1/home) and [Prof. Vineet Kumar](http://nsut.ac.in/en/node/554) at the APC Lab, NSIT.
+Before that, I earned my Bachelor’s in Electrical Engineering from [Delhi University](https://www.du.ac.in), where I worked with [Prof. K.P.S. Rana](https://sites.google.com/site/kpsrana1/home) and [Prof. Vineet Kumar](http://nsut.ac.in/en/node/554) at the APC Lab, NSIT.
 
-You can find more details in my [CV](https://Prabhav55221.github.io/file/prabhavsresume.pdf). Feel free to reach out at: `prabhavs@cs.utexas.edu`.
+You can find more details in my [CV](https://Prabhav55221.github.io/file/prabhavsresume.pdf). Feel free to reach out at: `prabhavs [at] cs.utexas.edu`.
 
 ---
 ## Research Interests
 
-I am interested in **computational linguistics**, with an emphasis on approaches that are adaptable to supervision constraints and aligned with how **humans naturally teach, label, and reason**. Specifically, this boils dow to:
+I am interested in the broad field of **computational linguistics**. Specifically, how do language models **communicate** and participate in **discourse** *(with people)* and how ideas from **linguistics** can reduce friction in that communication. Presently, this centers on two areas:
 
 <div class="research-list" markdown="1">
 
-1. **Clarification, Uncertainty & Attribution:** Studying how *models navigate ambiguous conversations*: knowing when and how to seek clarification, expressing uncertainty and underspecification.
+1. **Discourse and Pragmatics:** How models *interpret and produce language in context*, including what a speaker means **beyond what they say**, what speakers and listeners **share**, and how a conversation develops over many turns.
 
 2. **Human-AI Collaboration:** Building frameworks that optimize decisions in human-LLM workflows, determining when human judgment is needed versus when LLMs suffice (See [this](https://arxiv.org/abs/2610.12379v1) and [this](https://Prabhav55221.github.io/file/MASCSLL-FINAL.pdf)).
-
-3. **Reasoning in LLMs:** Understanding and surfacing uncertainty in LLM reasoning, and grounding reasoning chains in relevant documents from the model’s training data.
-
+   
 </div>
 
 <details>
@@ -36,7 +34,7 @@ I am interested in **computational linguistics**, with an emphasis on approaches
 <br>
 
 <p>
-I began my research journey with emotion recognition, and while I’ve developed a fair amount of expertise in that space. I was also drawn to <strong>speaker recognition</strong> and <strong>diarization</strong>. I found diarization particularly interesting — it's a fundamental speech task with open challenges in <em>temporal structure, multimodal fusion, and low-resource adaptation</em>. I also dabbled in mulimodality: Fusing audio, text, and vision to solve tasks that are natural for humans — but hard for machines. Some of my papers in this field are: 
+I began my research journey with emotion recognition in 2018. I was also drawn to <strong>speaker recognition</strong> and <strong>diarization</strong>. I found diarization particularly interesting — it's a fundamental speech task with open challenges in <em>temporal structure, multimodal fusion, and low-resource adaptation</em>. I also dabbled in multimodality: Fusing audio, text, and vision to solve tasks that are natural for humans, but hard for machines. Some of my papers in this field are: 
 </p>
 
 <ul>

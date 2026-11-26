@@ -28,14 +28,14 @@ conferences:
       paper: "https://www.isca-archive.org/interspeech_2025/singh25b_interspeech.html"
 
   - title: "The JHU-MIT System for NIST SRE24: Post-Evaluation Analysis"
-    authors: "Jesus Villalba, Jonas Borgstron, Prabhav Singh et al."
+    authors: "Jesus Villalba, Jonas Borgstrom, Prabhav Singh et al."
     venue: "IEEE Automatic Speech Recognition and Understanding Workshop (ASRU 2025)"
     year: 2025
     links:
       paper: "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11434674"
 
   - title: "Multimodal Emotion Recognition Harnessing the Complementarity of Speech, Language, and Vision"
-    authors: "Thomas Thebaud†, Anna Favaro†, Prabhav Singh†, Yaohan Guan†, Yuchen Yang†, Jesus Villalba, Laureano Mono-Velazquez, Najim Dehak"
+    authors: "Thomas Thebaud†, Anna Favaro†, Prabhav Singh†, Yaohan Guan†, Yuchen Yang†, Jesus Villalba, Laureano Moro-Velazquez, Najim Dehak"
     venue: "26th ACM International Conference on Multimodal Interaction (ICMI '24) · San Jose, Costa Rica"
     year: 2024
     links:

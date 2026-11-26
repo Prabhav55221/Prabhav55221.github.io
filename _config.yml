@@ -15,6 +15,9 @@ collections:
   reading_notes:
     output: true
     permalink: /reading-notes/:name/
+  blog:
+    output: true
+    permalink: /blog/:name/
 
 defaults:
   - scope:
@@ -27,6 +30,11 @@ defaults:
       type: "reading_notes"
     values:
       layout: "reading-note"
+  - scope:
+      path: ""
+      type: "blog"
+    values:
+      layout: "blog-post"
 
 markdown:    kramdown
 highlighter: rouge
@@ -41,5 +49,4 @@ exclude:
   - Gemfile.lock
   - README.md
   - LICENSE
-  - backup
   - "*.sh"
